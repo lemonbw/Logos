@@ -1,2 +1,5 @@
-Commercial use is permitted only with the permission of the author.
-Logos © 2025 by Leon Blackwhite is licensed under CC BY 4.0.
+HISTORICAL LICENSE NOTICE — CURRENT TERMS ARE IN LICENSE AND BRAND-LICENSE.md
+
+The Rights Holder confirms that Leon Blackwhite is their pseudonym. An earlier version of this file stated that “Logos © 2025 by Leon Blackwhite” were licensed under CC BY 4.0. That notice remains in the Git history and applied to the logo material offered with that notice. CC BY 4.0 grants are irrevocable for recipients who received licensed material; replacing this file and removing old image files from the current revision cannot take those rights back.
+
+The new asset GL-001, `assets/logos/primary/GrayverisLogo.jpg`, is first included in the repository in the 2026-12-03 revision. No CC BY 4.0 permission is granted for GL-001. Its prospective terms are in BRAND-LICENSE.md; those terms do not alter rights already granted for earlier material. Earlier image files remain in prior Git history and can still be obtained from those revisions. Do not treat this notice as a legal determination of the scope of any earlier grant.
